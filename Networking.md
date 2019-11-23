@@ -11,6 +11,8 @@ Networking
 - ROS: https://answers.ros.org/question/256435/connect-two-networks-with-one-roscore/
 - ROS: https://risc.readthedocs.io/2-ros-network-wifi-ethernet.html
 
+- Sharing: https://medium.com/@TarunChinmai/sharing-internet-connection-from-a-linux-machine-over-ethernet-a5cbbd775a4f
+
 ## NetworkManager
 
 How to turn off:
