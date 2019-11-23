@@ -8,6 +8,8 @@ Networking
 - https://askubuntu.com/questions/62027/how-do-i-bridge-network-interfaces
 - brctl wlan0 4addr: https://serverfault.com/a/554663
 
+- ROS: https://answers.ros.org/question/256435/connect-two-networks-with-one-roscore/
+
 ## NetworkManager
 
 How to turn off:
