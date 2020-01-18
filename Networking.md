@@ -71,5 +71,5 @@ $ sudo systemctl disable NetworkManager
 ### wifi
 
 - `iw list` -- shows a bunch of information about your NIC, including capabilities and frequencies
-- `iwlist` -- shows similar info
+- `iwlist` -- included in `wireless-tools` package; shows similar info (but you should favor `iw`)
 - `iw dev wlan0 link` -- shows RSSI
