@@ -192,6 +192,8 @@ echo "Move .ovpn file to client computer and use 'sudo openvpn ${CLIENT_NAME}.ov
 echo
 ```
 
+**Note**: the `MYPATH` stuff is broken. Make sure you do this in `~/openvpn/client-configs`. The first time only the first part of the script will run. Run it again and it will do what its supposed to.
+
 ## Resources
 
 - ROS answer: [How to set up VPN between ROS machines](https://answers.ros.org/question/11045/how-to-set-up-vpn-between-ros-machines/?answer=16309#post-id-16309)
