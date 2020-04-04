@@ -129,6 +129,8 @@ Follow steps 1-6 and some of steps 7 and 8 from [this DigitalOcean guide](https:
     # add 'key-direction 1'
     ```
 
+    **Note**: See [this](https://askubuntu.com/a/1036209) for Ubuntu 18.04 client DNS resolution issues
+
 11. Generate Client Configurations
 
     Copy `make_config.sh` into `~/openvpn/client-configs`. See `make_config.sh` below.
@@ -199,3 +201,4 @@ echo
 - ROS answer: [How to set up VPN between ROS machines](https://answers.ros.org/question/11045/how-to-set-up-vpn-between-ros-machines/?answer=16309#post-id-16309)
 - DigitalOcean Guide: [How To Set Up an OpenVPN Server on Ubuntu 16.04](https://www.digitalocean.com/community/tutorials/how-to-set-up-an-openvpn-server-on-ubuntu-16-04)
 - [Bridged OpenVPN Server Setup](https://www.emaculation.com/doku.php/bridged_openvpn_server_setup)
+- SE.AskUbuntu: [Ubuntu 18.04 no DNS resolution when connected to openvpn](https://askubuntu.com/a/1036209)
