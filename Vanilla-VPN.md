@@ -5,7 +5,9 @@ Setting up OpenVPN on Ubuntu
 
 This guide creates a **tun** interface. Bridging creates a **tap** interface.
 
-**Note**: To change to **tap**, all I had to do was edit both the `/etc/openvpn/server.conf` and `<client>.ovpn` files and switch `dev tun` for `dev tap`.
+**Note**: To change to **tap**, all I had to do was edit both the `/etc/openvpn/server.conf` and `<client>.ovpn` files and switch `dev tun` for `dev tap`. However, this alone does not necessarily make it bridge as you would expect (everyone on same ip address subnet).
+
+**Note**: When debugging network connectivity, consider disabling firewall (`sudo ufw disable`) if there is one.
 
 ## Setup
 
