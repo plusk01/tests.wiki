@@ -17,6 +17,10 @@ It is not possible with an iPhone.
 
 On Linux, use [Sparrow-Wifi](https://github.com/ghostop14/sparrow-wifi).
 
+## Mesh Networking
+
+https://wireless.wiki.kernel.org/en/users/documentation/iw/vif
+
 ## Good Commands to Know
 
 Try and use the `iw` utility for inspecting wireless NIC related tasks. You'll see examples online that use the `wireless-tools` package (e.g., `iwlist`), but this package is older and does not produce as much info as `iw`. For example, to get a complete list of capabilities, use `iw list`.
