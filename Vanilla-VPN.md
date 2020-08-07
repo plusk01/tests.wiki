@@ -5,6 +5,8 @@ Setting up OpenVPN on Ubuntu
 
 This guide creates a **tun** interface. Bridging creates a **tap** interface.
 
+**Note**: To change to **tap**, all I had to do was edit both the `/etc/openvpn/server.conf` and `<client>.ovpn` files and switch `dev tun` for `dev tap`.
+
 ## Setup
 
 Follow steps 1-6 and some of steps 7 and 8 from [this DigitalOcean guide](https://www.digitalocean.com/community/tutorials/how-to-set-up-an-openvpn-server-on-ubuntu-16-04) to get basic setup. The steps below are mainly just copied from this guide, with some comments and hints.
