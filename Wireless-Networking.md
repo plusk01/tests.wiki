@@ -19,7 +19,8 @@ On Linux, use [Sparrow-Wifi](https://github.com/ghostop14/sparrow-wifi).
 
 ## Mesh Networking
 
-https://wireless.wiki.kernel.org/en/users/documentation/iw/vif
+- setting up ad-hoc (ibss) [vs ieee802.11s meshpoint]: https://wireless.wiki.kernel.org/en/users/documentation/iw/vif
+- ibss with olsrd: https://www.kwalinux.nl/what-a-mesh/1129/
 
 ## Good Commands to Know
 
